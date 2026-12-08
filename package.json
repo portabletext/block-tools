@@ -10,14 +10,13 @@
   ],
   "homepage": "https://www.portabletext.org",
   "bugs": {
-    "url": "https://github.com/portabletext/editor/issues"
+    "url": "https://github.com/portabletext/block-tools/issues"
   },
   "license": "MIT",
   "author": "Sanity.io <hello@sanity.io>",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/portabletext/editor.git",
-    "directory": "packages/block-tools"
+    "url": "git+https://github.com/portabletext/block-tools.git"
   },
   "files": [
     "lib"

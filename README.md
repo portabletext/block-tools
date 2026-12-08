@@ -2,7 +2,7 @@
 
 > Sanity-flavored HTML to Portable Text conversion
 
-This package wraps [`@portabletext/html`](../html) for use with Sanity schemas. If you're not using Sanity's schema system, use `@portabletext/html` directly - it has the same features with a simpler API.
+This package wraps [`@portabletext/html`](https://github.com/portabletext/editor/tree/main/packages/html) for use with Sanity schemas. If you're not using Sanity's schema system, use `@portabletext/html` directly - it has the same features with a simpler API.
 
 ## When to use which
 
@@ -54,7 +54,7 @@ const blocks = htmlToBlocks(
 
 Converts HTML to Portable Text blocks using a Sanity block content schema type.
 
-Internally delegates to `@portabletext/html` after converting the Sanity schema. Supports the same `parseHtml`, `rules`, and `keyGenerator` options. See the [`@portabletext/html` README](../html/README.md) for full documentation on rules, whitespace handling, image matchers, and paste source support.
+Internally delegates to `@portabletext/html` after converting the Sanity schema. Supports the same `parseHtml`, `rules`, and `keyGenerator` options. See the [`@portabletext/html` README](https://github.com/portabletext/editor/blob/main/packages/html/README.md) for full documentation on rules, whitespace handling, image matchers, and paste source support.
 
 Whitespace handling and image matchers use different option names here than in `@portabletext/html`:
 
@@ -74,7 +74,7 @@ const blocks = htmlToBlocks(html, blockContentType, {
 
 ### Rules from `@portabletext/block-tools/rules`
 
-The `@portabletext/block-tools/rules` subpath re-exports the table rules from `@portabletext/html/rules`: `createTableRule`, `createFlattenTableRule` and the `TableRuleContainers` type. They return rules that can be passed to the `rules` option of `htmlToBlocks`. Both take a `@portabletext/schema` `Schema`, not a compiled Sanity schema type. See [Table flattening](../html/README.md#table-flattening) and [Table deserialization](../html/README.md#table-deserialization) in the `@portabletext/html` README for their options and output.
+The `@portabletext/block-tools/rules` subpath re-exports the table rules from `@portabletext/html/rules`: `createTableRule`, `createFlattenTableRule` and the `TableRuleContainers` type. They return rules that can be passed to the `rules` option of `htmlToBlocks`. Both take a `@portabletext/schema` `Schema`, not a compiled Sanity schema type. See [Table flattening](https://github.com/portabletext/editor/blob/main/packages/html/README.md#table-flattening) and [Table deserialization](https://github.com/portabletext/editor/blob/main/packages/html/README.md#table-deserialization) in the `@portabletext/html` README for their options and output.
 
 ```ts nocheck
 import {htmlToBlocks} from '@portabletext/block-tools'
