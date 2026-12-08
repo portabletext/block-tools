@@ -1,0 +1,6 @@
+coverage
+lib
+CHANGELOG.md
+pnpm-lock.yaml
+
+.changeset/*.md
