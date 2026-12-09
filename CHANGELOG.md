@@ -1,5 +1,13 @@
 # Changelog
 
+## 6.0.11
+
+### Patch Changes
+
+- [#2](https://github.com/portabletext/block-tools/pull/2) [`13e9c78`](https://github.com/portabletext/block-tools/commit/13e9c78d7af74de70e9e6ee6adc2f7746c20b51b) Thanks [@christianhg](https://github.com/christianhg)! - fix: move the package's source to portabletext/block-tools
+  
+  The source now lives in [its own repository](https://github.com/portabletext/block-tools) instead of the portabletext/editor monorepo, and the package's repository and issue links point there.
+
 ## 6.0.10
 
 ### Patch Changes
